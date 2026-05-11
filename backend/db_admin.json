@@ -1,0 +1,13 @@
+{
+  "userdata": [
+    {
+      "id": "admin001",
+      "username": "mindbrainadmin",
+      "fullname": "MindBrain Admin",
+      "email": "mindbrainadmin@gmail.com",
+      "password": "mindboticsAdmin@2026", 
+      "mobileno": "9999999999",
+      "role": "admin"
+    }
+  ]
+}
